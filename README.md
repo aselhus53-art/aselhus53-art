@@ -3,7 +3,7 @@
 **Computer Science Graduate & IT Specialist based in the Netherlands 🇳🇱**  
 Focused on **Back-end Development** with **Python, SQL & C#** and **Cybersecurity** — passionate about building secure, reliable systems.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aseel-hussein-93969a1b2)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aseel-al-rusabi-93969a1b2)
 
 ---
 
