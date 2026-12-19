@@ -48,4 +48,4 @@ Focused on **Back-end Development** with **Python, SQL & C#** and **Cybersecurit
 
 ## 🚀 Featured Projects
 
-- **Quick Expense (Android)** — Offline-first, privacy-friendly expense tracker built with Java 17 and an HTML/CSS/JS WebView bridge, supporting Dutch, English, and Arabic (RTL), CSV export, native printing, and monthly budgets.
+- **[Quick Expense (Android)](https://github.com/aselhus53-art/Quick-Expense-anderoid)** — Offline-first, privacy-friendly expense tracker built with Java 17 and an HTML/CSS/JS WebView bridge, supporting Dutch, English, and Arabic (RTL), CSV export, native printing, and monthly budgets.
