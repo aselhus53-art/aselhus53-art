@@ -1,33 +1,68 @@
 # Hi, I'm Aseel Al-Rusabi 👋
 
-**Computer Science Graduate & IT Specialist based in the Netherlands 🇳🇱**  
-Focused on **Back-end Development** with **Python, SQL & C#** and **Cybersecurity** — passionate about building secure, reliable systems.
+**IT Specialist & Software Developer (HBO Informatica) | IT Support & Systeembeheer | Cybersecurity | Python & SQL**
+
+📍 Gouda, Netherlands
+
+Information Technology Specialist at **Bibliotheek Bloemendaal Gouda** · Nov 2026 – Present
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aseel-al-rusabi-93969a1b2)
 
+IT specialist and software developer with a BSc in Computer Science, officially evaluated by IDW / Nuffic as equivalent to a Dutch HBO Bachelor in Informatica. I support users and systems in day-to-day IT operations, and I build practical software with Python, SQL, C#/.NET, and Java/Android — with a focus on reliable systems, troubleshooting, and cybersecurity.
+
 ---
 
-## 🛠️ Tech Stack
+## 💼 Experience
 
-**Languages & Development:**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+- **Information Technology Specialist** — Bibliotheek Bloemendaal Gouda  
+  *Nov 2026 – Present · Gouda, Netherlands*
 
-**Security & Tools:**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-IBM%20SkillsBuild-054ADA?style=flat-square&logo=ibm&logoColor=white)
+- **IT Support Specialist** — DADIAH GENERAL TRADING  
+  *Aug 2019 – Jun 2021*
 
 ---
 
 ## 🎓 Education
 
-- **Bachelor of Science in Computer Sciences** — Thamar University (2019)  
+- **BSc in Computer Science** — Thamar University (2014 – 2018)  
   *Officially evaluated by **IDW / Nuffic (Netherlands, Jan 2024)** as equivalent to a Dutch **HBO Bachelor in Computer Science (Informatica)**.*
+
+---
+
+## 🛠️ Core Technical Skills
+
+**Languages & Development:**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+
+**IT Operations & Security:**  
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-0A66C2?style=flat-square)
+![IT Support](https://img.shields.io/badge/IT%20Support-4B5563?style=flat-square)
+![Troubleshooting](https://img.shields.io/badge/Troubleshooting-4B5563?style=flat-square)
+![System Administration](https://img.shields.io/badge/System%20Administration-4B5563?style=flat-square)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-IBM%20SkillsBuild-054ADA?style=flat-square&logo=ibm&logoColor=white)
+![Project Management](https://img.shields.io/badge/Project%20Management-054ADA?style=flat-square)
+
+**Tools:**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+Python · SQL · C#/.NET · Java/Android · Windows · Networking · IT Support · Troubleshooting · System Administration · Cybersecurity · Project Management
+
+---
+
+## 🌐 Languages
+
+| Language | Proficiency |
+| :--- | :--- |
+| Arabic | Native |
+| Dutch | Professional working proficiency |
+| English | Limited working proficiency |
 
 ---
 
@@ -66,4 +101,11 @@ Focused on **Back-end Development** with **Python, SQL & C#** and **Cybersecurit
 
 ## 🚀 Featured Projects
 
-- **[Quick Expense (Android)](https://github.com/aselhus53-art/Quick-Expense-anderoid)** — Offline-first, privacy-friendly expense tracker built with Java 17 and an HTML/CSS/JS WebView bridge, supporting Dutch, English, and Arabic (RTL), CSV export, native printing, and monthly budgets.
+- **[Quick Expense (Android)](https://github.com/aselhus53-art/Quick-Expense-anderoid)** — Offline-first, privacy-friendly multilingual expense tracker (Dutch, English, and Arabic with RTL support). Built with Java 17 and an HTML/CSS/JS WebView bridge, with CSV export, native printing, and monthly budgets.
+
+---
+
+## 📫 Connect
+
+- LinkedIn: [linkedin.com/in/aseel-al-rusabi-93969a1b2](https://www.linkedin.com/in/aseel-al-rusabi-93969a1b2)
+- GitHub: [github.com/aselhus53-art](https://github.com/aselhus53-art)
