@@ -31,6 +31,15 @@ IT specialist and software developer with a BSc in Computer Science, officially 
 
 ## 🛠️ Core Technical Skills
 
+**Project Management:**  
+![Project Management](https://img.shields.io/badge/Project%20Management-IBM%20SkillsBuild-054ADA?style=flat-square&logo=ibm&logoColor=white)
+![Project Planning](https://img.shields.io/badge/Project%20Planning-0A66C2?style=flat-square)
+![Deliverables](https://img.shields.io/badge/Deliverables-0A66C2?style=flat-square)
+![Reporting](https://img.shields.io/badge/Reporting-0A66C2?style=flat-square)
+![PMP / PMBOK Fundamentals](https://img.shields.io/badge/PMP%20%2F%20PMBOK-Fundamentals-054ADA?style=flat-square)
+
+- **Project Management** — Project Planning, Deliverables, Reporting, and PMP / PMBOK Fundamentals, backed by 8 IBM SkillsBuild certificates (Dec 2026).
+
 **Languages & Development:**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
@@ -46,13 +55,12 @@ IT specialist and software developer with a BSc in Computer Science, officially 
 ![Troubleshooting](https://img.shields.io/badge/Troubleshooting-4B5563?style=flat-square)
 ![System Administration](https://img.shields.io/badge/System%20Administration-4B5563?style=flat-square)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-IBM%20SkillsBuild-054ADA?style=flat-square&logo=ibm&logoColor=white)
-![Project Management](https://img.shields.io/badge/Project%20Management-054ADA?style=flat-square)
 
 **Tools:**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-Python · SQL · C#/.NET · Java/Android · Windows · Networking · IT Support · Troubleshooting · System Administration · Cybersecurity · Project Management
+Project Management · Python · SQL · C#/.NET · Java/Android · Windows · Networking · IT Support · Troubleshooting · System Administration · Cybersecurity
 
 ---
 
