@@ -111,6 +111,8 @@ Project Management · Python · SQL · C#/.NET · Java/Android · Windows · Net
 
 - **[Quick Expense (Android)](https://github.com/aselhus53-art/Quick-Expense-anderoid)** — Offline-first, privacy-friendly multilingual expense tracker (Dutch, English, and Arabic with RTL support). Built with Java 17 and an HTML/CSS/JS WebView bridge, with CSV export, native printing, and monthly budgets.
 
+- **CyberShield AI** — [Live App](https://cybershield-ai.apps.grok.bot) — Free, open-source (MIT) defensive cybersecurity AI agent web app supporting Arabic (RTL), English, and Dutch. Includes a live website security scanner (TLS/SSL, HTTP security headers, DNS/SPF/DMARC/CAA with SSRF protection), a 100% local device & password hardening auditor (Windows/macOS/Linux/Android/iOS), and a defensive AI security advisor.
+
 ---
 
 ## 📫 Connect
