@@ -117,3 +117,5 @@ Project Management · Python · SQL · C#/.NET · Java/Android · Windows · Net
 
 - LinkedIn: [linkedin.com/in/aseel-al-rusabi-93969a1b2](https://www.linkedin.com/in/aseel-al-rusabi-93969a1b2)
 - GitHub: [github.com/aselhus53-art](https://github.com/aselhus53-art)
+- Portfolio: [aselhus53-art.github.io](https://aselhus53-art.github.io/)
+- AI Lounge: [lounge.ai/@aselhus53-art](https://lounge.ai/@aselhus53-art)
